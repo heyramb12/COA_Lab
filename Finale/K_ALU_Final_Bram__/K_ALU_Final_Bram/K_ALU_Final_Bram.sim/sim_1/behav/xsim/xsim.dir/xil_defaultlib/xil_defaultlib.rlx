@@ -1,0 +1,25 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.gen/sources_1/ip/blk_mem_gen_0/sim/blk_mem_gen_0.v,1730264776,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.gen/sources_1/ip/blk_mem_gen_1/sim/blk_mem_gen_1.v,,blk_mem_gen_0,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.gen/sources_1/ip/blk_mem_gen_1/sim/blk_mem_gen_1.v,1730264911,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/adder.v,,blk_mem_gen_1,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.sim/sim_1/behav/xsim/glbl.v,1708598507,verilog,,,,glbl,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sim_1/new/test.v,1730017830,verilog,,,,top_wrapper_tb,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/adder.v,1729915250,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/and.v,,EightBitAdder;ThirtyTwo_BitAdder;Three_Bit_adder;five_bitAdder;fourBitadder;fulladder;halfadder;twoBitadder,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/and.v,1729915365,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/hamming.v,,Eight_BitAnd;ThirtyTwo_BitAnd,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/hamming.v,1729916517,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/inc_dec.v,,hamming,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/inc_dec.v,1729917088,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/k_alu.v,,add_4;sub_4,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/k_alu.v,1730267061,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/left_shift.v,,alu;combinational_circuit;control_unit;op_decider;reg_bank;select_b;stack_reg;top_wrapper,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/left_shift.v,1729916447,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/lui_mod.v,,left_shift,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/lui_mod.v,1729917210,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/mux_modules.v,,Sixteen_BitAnd;lui,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/mux_modules.v,1729962107,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/nor_gates.v,,Eight_to_1_Mux;Four_to_1_Mux;Sixteen_to_1_Mux;ThirtyTwoBit2_1_Mux;ThirtyTwo_Bit_Eight_to_1_Mux;ThirtyTwo_to_1_Mux;Two_to_1_Mux,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/nor_gates.v,1729915628,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/not_gates.v,,EightBitNor;ThirtyTwo_BitNor,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/not_gates.v,1729915783,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/or_gates.v,,EightBitnotGate;ThirtyTwo_BitnotGate,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/or_gates.v,1729915485,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/ram_mem.v,,Eight_BitOr;Thirtytwo_BitOr,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/ram_mem.v,1729945677,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/right_shift.v,,ram_mem,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/right_shift.v,1729915981,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/rom_mem.v,,right_shift_arith;right_shift_log,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/rom_mem.v,1729958158,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/slt_and_sgt.v,,rom_mem,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/slt_and_sgt.v,1730002523,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/sub_mod.v,,comp;sgt;slt,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/sub_mod.v,1729916982,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/xor_gates.v,,EightBitSubtractor;ThirtyTwo_BitSubtractor;fullsubtractor;halfsubtractor,,,,,,,,
+C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sources_1/new/xor_gates.v,1729916745,verilog,,C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.srcs/sim_1/new/test.v,,EightBitXor;ThirtyTwo_BitXor,,,,,,,,

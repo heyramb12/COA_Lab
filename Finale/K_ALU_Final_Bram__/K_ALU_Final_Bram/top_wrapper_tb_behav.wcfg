@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="top_wrapper_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="top_wrapper_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="99,972.166 ns"></ZoomStartTime>
+      <ZoomEndTime time="100,028.667 ns"></ZoomEndTime>
+      <Cursor1Time time="100,000.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="168"></NameColumnWidth>
+      <ValueColumnWidth column_width="167"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="52" />
+   <wvobject fp_name="/top_wrapper_tb/inst/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/external_inp" type="logic">
+      <obj_property name="ElementShortName">external_inp</obj_property>
+      <obj_property name="ObjectShortName">external_inp</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/out" type="array">
+      <obj_property name="ElementShortName">out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">out[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/pc" type="array">
+      <obj_property name="ElementShortName">pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/npc" type="array">
+      <obj_property name="ElementShortName">npc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">npc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/Alu_Out" type="array">
+      <obj_property name="ElementShortName">Alu_Out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Alu_Out[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/cond" type="array">
+      <obj_property name="ElementShortName">cond[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cond[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/cond1" type="array">
+      <obj_property name="ElementShortName">cond1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cond1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/cond2" type="array">
+      <obj_property name="ElementShortName">cond2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cond2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/cond3" type="array">
+      <obj_property name="ElementShortName">cond3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cond3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/ir" type="array">
+      <obj_property name="ElementShortName">ir[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ir[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/A" type="array">
+      <obj_property name="ElementShortName">A[31:0]</obj_property>
+      <obj_property name="ObjectShortName">A[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/B_reg" type="array">
+      <obj_property name="ElementShortName">B_reg[31:0]</obj_property>
+      <obj_property name="ObjectShortName">B_reg[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/B_sp" type="array">
+      <obj_property name="ElementShortName">B_sp[31:0]</obj_property>
+      <obj_property name="ObjectShortName">B_sp[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/B" type="array">
+      <obj_property name="ElementShortName">B[31:0]</obj_property>
+      <obj_property name="ObjectShortName">B[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/C" type="array">
+      <obj_property name="ElementShortName">C[31:0]</obj_property>
+      <obj_property name="ObjectShortName">C[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/temp_npc" type="array">
+      <obj_property name="ElementShortName">temp_npc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">temp_npc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/temp_cond" type="array">
+      <obj_property name="ElementShortName">temp_cond[31:0]</obj_property>
+      <obj_property name="ObjectShortName">temp_cond[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/temp_cond1" type="array">
+      <obj_property name="ElementShortName">temp_cond1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">temp_cond1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/temp_cond2" type="array">
+      <obj_property name="ElementShortName">temp_cond2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">temp_cond2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/temp_cond3" type="array">
+      <obj_property name="ElementShortName">temp_cond3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">temp_cond3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/write_data" type="array">
+      <obj_property name="ElementShortName">write_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">write_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/loadIr" type="logic">
+      <obj_property name="ElementShortName">loadIr</obj_property>
+      <obj_property name="ObjectShortName">loadIr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/loadNpc" type="logic">
+      <obj_property name="ElementShortName">loadNpc</obj_property>
+      <obj_property name="ObjectShortName">loadNpc</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/read_from_reg" type="logic">
+      <obj_property name="ElementShortName">read_from_reg</obj_property>
+      <obj_property name="ObjectShortName">read_from_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/pop_st_ptr" type="logic">
+      <obj_property name="ElementShortName">pop_st_ptr</obj_property>
+      <obj_property name="ObjectShortName">pop_st_ptr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/load_alu_out" type="logic">
+      <obj_property name="ElementShortName">load_alu_out</obj_property>
+      <obj_property name="ObjectShortName">load_alu_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/load_cond" type="logic">
+      <obj_property name="ElementShortName">load_cond</obj_property>
+      <obj_property name="ObjectShortName">load_cond</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/load_cond1" type="logic">
+      <obj_property name="ElementShortName">load_cond1</obj_property>
+      <obj_property name="ObjectShortName">load_cond1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/load_cond2" type="logic">
+      <obj_property name="ElementShortName">load_cond2</obj_property>
+      <obj_property name="ObjectShortName">load_cond2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/load_cond3" type="logic">
+      <obj_property name="ElementShortName">load_cond3</obj_property>
+      <obj_property name="ObjectShortName">load_cond3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/inst" type="array">
+      <obj_property name="ElementShortName">inst[3:0]</obj_property>
+      <obj_property name="ObjectShortName">inst[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/load_pc" type="logic">
+      <obj_property name="ElementShortName">load_pc</obj_property>
+      <obj_property name="ObjectShortName">load_pc</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/read_from_DM" type="logic">
+      <obj_property name="ElementShortName">read_from_DM</obj_property>
+      <obj_property name="ObjectShortName">read_from_DM</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/write_to_DM" type="logic">
+      <obj_property name="ElementShortName">write_to_DM</obj_property>
+      <obj_property name="ObjectShortName">write_to_DM</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/push_st_ptr" type="logic">
+      <obj_property name="ElementShortName">push_st_ptr</obj_property>
+      <obj_property name="ObjectShortName">push_st_ptr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/write_to_reg" type="logic">
+      <obj_property name="ElementShortName">write_to_reg</obj_property>
+      <obj_property name="ObjectShortName">write_to_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/op" type="array">
+      <obj_property name="ElementShortName">op[2:0]</obj_property>
+      <obj_property name="ObjectShortName">op[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/port_A" type="array">
+      <obj_property name="ElementShortName">port_A[3:0]</obj_property>
+      <obj_property name="ObjectShortName">port_A[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/port_B" type="array">
+      <obj_property name="ElementShortName">port_B[3:0]</obj_property>
+      <obj_property name="ObjectShortName">port_B[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/port_C" type="array">
+      <obj_property name="ElementShortName">port_C[3:0]</obj_property>
+      <obj_property name="ObjectShortName">port_C[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/funct" type="array">
+      <obj_property name="ElementShortName">funct[3:0]</obj_property>
+      <obj_property name="ObjectShortName">funct[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/imm1_msb" type="logic">
+      <obj_property name="ElementShortName">imm1_msb</obj_property>
+      <obj_property name="ObjectShortName">imm1_msb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/imm2_msb" type="logic">
+      <obj_property name="ElementShortName">imm2_msb</obj_property>
+      <obj_property name="ObjectShortName">imm2_msb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/Imm1" type="array">
+      <obj_property name="ElementShortName">Imm1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Imm1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/Imm2" type="array">
+      <obj_property name="ElementShortName">Imm2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Imm2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/LMD" type="array">
+      <obj_property name="ElementShortName">LMD[31:0]</obj_property>
+      <obj_property name="ObjectShortName">LMD[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/in1" type="array">
+      <obj_property name="ElementShortName">in1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">in1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/in2" type="array">
+      <obj_property name="ElementShortName">in2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">in2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/temp_out" type="array">
+      <obj_property name="ElementShortName">temp_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">temp_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/top_wrapper_tb/inst/halt_signal" type="logic">
+      <obj_property name="ElementShortName">halt_signal</obj_property>
+      <obj_property name="ObjectShortName">halt_signal</obj_property>
+   </wvobject>
+</wave_config>

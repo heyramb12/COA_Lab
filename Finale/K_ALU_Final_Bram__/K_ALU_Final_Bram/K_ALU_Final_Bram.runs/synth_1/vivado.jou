@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Tue Nov  5 09:24:15 2024
+# Process ID: 19212
+# Current directory: C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.runs/synth_1
+# Command line: vivado.exe -log clk_top_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source clk_top_wrapper.tcl
+# Log file: C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.runs/synth_1/clk_top_wrapper.vds
+# Journal file: C:/Users/adity/K_ALU_Final_Bram/K_ALU_Final_Bram.runs/synth_1\vivado.jou
+# Running On        :ADITYA
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :Intel(R) Core(TM) i5-1035G1 CPU @ 1.00GHz
+# CPU Frequency     :1190 MHz
+# CPU Physical cores:4
+# CPU Logical cores :8
+# Host memory       :8350 MB
+# Swap memory       :9383 MB
+# Total Virtual     :17734 MB
+# Available Virtual :4434 MB
+#-----------------------------------------------------------
+source clk_top_wrapper.tcl -notrace
